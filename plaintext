@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emprendimiento Juvenil</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#165DFF',
+                        secondary: '#36CFC9',
+                        dark: '#1D2129',
+                        light: '#F2F3F5',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .section-padding {
+                @apply py-12 px-4 md:px-8 lg:px-16;
+            }
+            .card-shadow {
+                @apply shadow-lg hover:shadow-xl transition-shadow duration-300;
+            }
+        }
+    </style>
+</head>
+<body class="font-sans text-dark bg-white">
+    <!-- Encabezado -->
+    <header class="bg-gradient-to-r from-primary to-secondary text-white py-16 px-4 text-center">
+        <h1 class="text-[clamp(2rem,5vw,3.5rem)] font-bold mb-4">Emprendimiento Juvenil</h1>
+        <p class="text-lg md:text-xl max-w-3xl mx-auto">Ideas que transforman, jóvenes que construyen el futuro</p>
+    </header>
+
+    <!-- Navegación -->
+    <nav class="bg-light sticky top-0 z-50 shadow-md">
+        <div class="container mx-auto px-4 py-3">
+            <ul class="flex flex-wrap justify-center gap-6 md:gap-8 font-medium">
+                <li><a href="#que-es" class="hover:text-primary transition-colors">¿Qué es?</a></li>
+                <li><a href="#importancia" class="hover:text-primary transition-colors">Importancia</a></li>
+                <li><a href="#ventajas" class="hover:text-primary transition-colors">Ventajas</a></li>
+                <li><a href="#desventajas" class="hover:text-primary transition-colors">Desventajas</a></li>
+                <li><a href="#consejos" class="hover:text-primary transition-colors">Consejos</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container mx-auto">
+        <!-- Sección: ¿Qué es? -->
+        <section id="que-es" class="section-padding bg-white">
+            <div class="max-w-4xl mx-auto">
+                <div class="text-center mb-10">
+                    <h2 class="text-[clamp(1.5rem,3vw,2.2rem)] font-bold text-primary mb-2">¿Qué es el Emprendimiento Juvenil?</h2>
+                    <div class="w-20 h-1 bg-secondary mx-auto rounded-full"></div>
+                </div>
+                
+                <div class="bg-light/50 rounded-2xl p-6 md:p-8 card-shadow">
+                    <p class="text-lg leading-relaxed mb-4">
+                        Es la capacidad, iniciativa y creatividad de las personas jóvenes —generalmente entre los 15 y 29 años— para identificar oportunidades, desarrollar ideas nuevas y poner en marcha proyectos, negocios o actividades que generen valor, resuelvan problemas o cubran necesidades en su comunidad o entorno.
+                    </p>
+                    <p class="text-lg leading-relaxed">
+                        No se trata únicamente de crear empresas o generar ganancias económicas, también abarca proyectos sociales, culturales, tecnológicos o medioambientales. Se caracteriza por ser dinámico, innovador y estar muy ligado al uso de nuevas tecnologías y formas diferentes de ver y transformar la realidad.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección: Importancia -->
+        <section id="importancia" class="section-padding bg-light/30">
+            <div class="max-w-4xl mx-auto">
+                <div class="text-center mb-10">
+                    <h2 class="text-[clamp(1.5rem,3vw,2.2rem)] font-bold text-primary mb-2">Importancia</h2>
+                    <div class="w-20 h-1 bg-secondary mx-auto rounded-full"></div>
+                </div>
+                
+                <div class="bg-white rounded-2xl p-6 md:p-8 card-shadow">
+                    <ul class="space-y-4 text-lg">
+                        <li class="flex gap-3">
+                            <i class="fa fa-check-circle text-secondary text-xl mt-1"></i>
+                            <span><strong>Desarrollo integral:</strong> Ayuda a formar personas con iniciativa, autonomía y capacidad de liderazgo, mejorando su confianza y autoestima.</span>
+                        </li>
+                        <li class="flex gap-3">
+                            <i class="fa fa-check-circle text-secondary text-xl mt-1"></i>
+                            <span><strong>Impulso económico:</strong> Genera nuevas fuentes de empleo, fomenta la innovación y contribuye al crecimiento de la economía local y nacional.</span>
+                        </li>
+                        <li class="flex gap-3">
+                            <i class="fa fa-check-circle text-secondary text-xl mt-1"></i>
+                            <span><strong>Solución de problemas:</strong> Los jóvenes abordan retos sociales, ambientales o culturales con perspectivas frescas y soluciones creativas.</span>
+                        </li>
+                        <li class="flex gap-3">
+                            <i class="fa fa-check-circle text-secondary text-xl mt-1"></i>
+                            <span><strong>Preparación para el futuro:</strong> Desarrolla habilidades prácticas muy valoradas en el mundo laboral actual: trabajo en equipo, toma de decisiones, gestión de recursos y adaptación al cambio.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección: Ventajas -->
+        <section id="ventajas" class="section-padding bg-white">
+            <div class="max-w-4xl mx-auto">
+                <div class="text-center mb-10">
+                    <h2 class="text-[clamp(1.5rem,3vw,2.2rem)] font-bold text-primary mb-2">Ventajas</h2>
+                    <div class="w-20 h-1 bg-secondary mx-auto rounded-full"></div>
+                </div>
+                
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="bg-green-50 rounded-xl p-6 card-shadow">
+                        <i class="fa fa-lightbulb-o text-secondary text-3xl mb-3"></i>
+                        <h3 class="font-bold text-xl mb-2">Innovación y Creatividad</h3>
+                        <p>Las y los jóvenes tienen mayor facilidad para adaptarse a nuevas tecnologías y proponer ideas diferentes y originales.</p>
+                    </div>
+                    
+                    <div class="bg-green-50 rounded-xl p-6 card-shadow">
+                        <i class="fa fa-user-circle text-secondary text-3xl mb-3"></i>
+                        <h3 class="font-bold text-xl mb-2">Autonomía e Independencia</h3>
+                        <p>Permite tomar decisiones propias, definir el rumbo del proyecto y trabajar en lo que realmente te apasiona e interesa.</p>
+                    </div>
+                    
+                    <div class="bg-green-50 rounded-xl p-6 card-shadow">
+                        <i class="fa fa-line-chart text-secondary text-3xl mb-3"></i>
+                        <h3 class="font-bold text-xl mb-2">Aprendizaje Rápido</h3>
+                        <p>Comenzar a temprana edad da más tiempo para probar, equivocarse, aprender y crecer profesional y personalmente.</p>
+                    </div>
+                    
+                    <div class="bg-green-50 rounded-xl p-6 card-shadow">
+                        <i class="fa fa-heart text-secondary text-3xl mb-3"></i>
+                        <h3 class="font-bold text-xl mb-2">Impacto Positivo</h3>
+                        <p>Es una forma directa de aportar valor, ayudar a la comunidad y generar cambios favorables en el entorno.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección: Desventajas -->
+        <section id="desventajas" class="section-padding bg-light/30">
+            <div class="max-w-4xl mx-auto">
+                <div class="text-center mb-10">
+                    <h2 class="text-[clamp(1.5rem,3vw,2.2rem)] font-bold text-primary mb-2">Desventajas y Retos</h2>
+                    <div class="w-20 h-1 bg-secondary mx-auto rounded-full"></div>
+                </div>
+                
+                <div class="bg-white rounded-2xl p-6 md:p-8 card-shadow">
+                    <div class="space-y-5 text-lg">
+                        <div class="flex gap-4">
+                            <i class="fa fa-exclamation-triangle text-amber-500 text-xl mt-1"></i>
+                            <div>
+                                <h3 class="font-semibold">Falta de experiencia y conocimientos</h3>
+                                <p class="text-gray-600">Al ser nuevos en el ámbito profesional, es posible desconocer aspectos legales, administrativos o financieros necesarios para gestionar bien el proyecto.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex gap-4">
+                            <i class="fa fa-exclamation-triangle text-amber-500 text-xl mt-1"></i>
+                            <div>
+                                <h3 class="font-semibold">Recursos limitados</h3>
+                                <p class="text-gray-600">Generalmente se cuenta con poco dinero, poco acceso a financiamiento o pocos contactos para impulsar el emprendimiento.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex gap-4">
+                            <i class="fa fa-exclamation-triangle text-amber-500 text-xl mt-1"></i>
+                            <div>
+                                <h3 class="font-semibold">Dificultad para equilibrar actividades</h3>
+                                <p class="text-gray-600">Puede generar mucha carga de trabajo, afectando el rendimiento escolar, el descanso o las relaciones personales si no se organiza bien el tiempo.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex gap-4">
+                            <i class="fa fa-exclamation-triangle text-amber-500 text-xl mt-1"></i>
+                            <div>
+                                <h3 class="font-semibold">Riesgo de fracaso o frustración</h3>
+                                <p class="text-gray-600">Al ser proyectos nuevos, existe riesgo de que no funcionen como se espera, y al ser jóvenes, la presión o el rechazo pueden afectar emocionalmente.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección: Consejos -->
+        <section id="consejos" class="section-padding bg-white">
+            <div class="max-w-4xl mx-auto">
+                <div class="text-center mb-10">
+                    <h2 class="text-[clamp(1.5rem,3vw,2.2rem)] font-bold text-primary mb-2">Consejos para Emprender</h2>
+                    <div class="w-20 h-1 bg-secondary mx-auto rounded-full"></div>
+                </div>
+                
+                <div class="bg-gradient-to-br from-primary/5 to-secondary/5 rounded-2xl p-6 md:p-8 card-shadow">
+                    <ol class="space-y-5 text-lg list-decimal list-inside">
+                        <li class="font-medium">
+                            <span class="font-bold text-primary">Empieza poco a poco:</span> No intentes hacer todo grande al inicio. Comienza con una idea sencilla, protótipos pequeños y ve creciendo conforme aprendes y avanzas.
+                        </li>
+                        <li class="font-medium">
+                            <span class="font-bold text-primary">Investiga y aprende:</span> Conoce bien qué problema vas a resolver, quiénes son las personas a las que te diriges y qué otras soluciones existen ya. El conocimiento reduce errores.
+                        </li>
+                        <li class="font-medium">
+                            <span class="font-bold text-primary">Busca apoyo y guía:</span> No lo hagas solo. Pide consejo a profesores, familiares, mentores o instituciones que apoyen el emprendimiento juvenil. La orientación marca la diferencia.
+                        </li>
+                        <li class="font-medium">
+                            <span class="font-bold text-primary">Organiza tu tiempo:</span> Establece horarios y prioridades claras para que tu proyecto no afecte tus estudios ni tu bienestar personal. El equilibrio es clave para durar.
+                        </li>
+                        <li class="font-medium">
+                            <span class="font-bold text-primary">Acepta los errores como aprendizaje:</span> Equivocarse es normal y necesario. Cada fallo te enseña qué mejorar. No te desanimes, ajusta y sigue adelante.
+                        </li>
+                        <li class="font-medium">
+                            <span class="font-bold text-primary">Cuida tus recursos:</span> Administra bien el dinero, materiales y herramientas. Busca formas económicas o gratuitas de empezar antes de hacer inversiones grandes.
+                        </li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pie de página -->
+    <footer class="bg-dark text-white py-8 px-4 text-center">
+        <p class="text-lg">Emprendimiento Juvenil | Construyendo el futuro hoy</p>
+        <p class="text-sm text-gray-400 mt-2">Página educativa elaborada para compartir ideas y conocimientos</p>
+    </footer>
+</body>
+</html>
